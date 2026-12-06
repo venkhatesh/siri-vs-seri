@@ -76,7 +76,7 @@ The analysis shows that the difference between them comes down mostly to **one s
 
 A small **depthwise-separable CNN (DS-CNN)**, the architecture family commonly used for on-device keyword spotting.
 Input: a 40-band log-mel spectrogram. Output: one of three classes, `siri`, `seri`, or `other`.
-The current model is a first baseline. The next version will be trained on a larger, more varied dataset (see the roadmap).
+The current model is a first baseline. The next version will be trained on a larger, more varied dataset.
 
 ## Data and privacy
 
@@ -97,16 +97,3 @@ Then run the analysis on your own voice:
 
 It would be fun to see whether other Tamil speakers show the same vowel difference.
 
----
-
-## Roadmap
-
-- [x] Record an initial dataset (Siri / seri / other)
-- [x] Phonetic analysis of the two words
-- [x] Baseline DS-CNN keyword-spotting model
-- [ ] Larger dataset: more sessions, environments, distances, and speaking styles, plus look-alike words (*serious, sorry, siru, seru, saree…*)
-- [ ] Recordings from more Tamil speakers
-- [ ] Improved training pipeline: word-centred windows, augmentation, held-out test set
-- [ ] Explainability: check that the model focuses on the vowel, as the analysis suggests
-- [ ] Real-time streaming detector
-- [ ] Experiment: which of my "seri" takes actually wake up Siri, and do they have the most "ee"-like vowel?
