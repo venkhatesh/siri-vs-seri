@@ -1,0 +1,23 @@
+# --- Personal voice recordings: never committed ---
+dataset/
+data/
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# Features derived from the recordings (mel spectrograms, per-clip measurements)
+preprocessed/
+*.npy
+analysis/out/features.csv
+
+# Model weights (retrained locally from the private data)
+*.pth
+*.pt
+
+# Python / Jupyter / OS
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

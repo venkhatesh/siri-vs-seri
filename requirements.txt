@@ -1,0 +1,11 @@
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+tqdm
+librosa
+praat-parselmouth
+sounddevice
+soundfile
+torch
